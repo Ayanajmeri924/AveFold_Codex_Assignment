@@ -44,7 +44,7 @@ A Java-based desktop banking application featuring authentication, deposits, wit
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com/YOUR_USERNAME/AveFold_Codex_Assignment.git
+   git clone https://github.com/Ayanajmeri924/AveFold_Codex_Assignment.git
    ```
 
 2. Open the project folder.
